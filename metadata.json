@@ -1,0 +1,6 @@
+{
+  "name": "OceanEmbed",
+  "description": "Subsurface ocean temperature reconstruction (0-1000 m) across the North Indian Ocean from surface satellite observations for Smart India Hackathon 2026 (PS SIH26066, MoES/INCOIS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Leaflet map integration styles */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #e2e8f0;
+}
+
+/* Tailwind CSS reset overrides for Leaflet tiles and image overlays */
+.leaflet-container img,
+.leaflet-tile-pane img,
+.leaflet-tile-container img,
+.leaflet-image-layer {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.dark .leaflet-container {
+  background: #09131d;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px !important;
+  opacity: 0.75;
+}
+
+.dark .leaflet-control-attribution {
+  background: rgba(7, 13, 20, 0.8) !important;
+  color: #94a3b8 !important;
+}
+
+.dark .leaflet-control-attribution a {
+  color: #38bdf8 !important;
+}
+
+/* Leaflet basin labels clean typography reset */
+.nio-basin-label {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  pointer-events: none;
+}

@@ -1,0 +1,2647 @@
+{
+  "data_period": "2020-01-01 to 2020-01-05",
+  "n_days": 5,
+  "n_samples": 752915,
+  "in_sample": true,
+  "argo_used_in_training": false,
+  "evaluated_at": "2026-11-16T15:40:21.507366+00:00",
+  "overall": {
+    "model": {
+      "n": 752915,
+      "rmse": 1.5193,
+      "mae": 1.1837,
+      "bias": -0.3175,
+      "r2": 0.9462,
+      "corr": 0.9746
+    },
+    "baseline": {
+      "n": 752915,
+      "rmse": 0.8906,
+      "mae": 0.5893,
+      "bias": -0.0,
+      "r2": 0.9815,
+      "corr": 0.9907
+    }
+  },
+  "regions": {
+    "Arabian Sea": {
+      "model": {
+        "n": 468810,
+        "rmse": 1.4921,
+        "mae": 1.1365,
+        "bias": -0.3893,
+        "r2": 0.9412,
+        "corr": 0.973
+      },
+      "baseline": {
+        "n": 468810,
+        "rmse": 0.8273,
+        "mae": 0.5478,
+        "bias": -0.0409,
+        "r2": 0.9819,
+        "corr": 0.9909
+      }
+    },
+    "Bay of Bengal": {
+      "model": {
+        "n": 284105,
+        "rmse": 1.5632,
+        "mae": 1.2616,
+        "bias": -0.199,
+        "r2": 0.9522,
+        "corr": 0.9767
+      },
+      "baseline": {
+        "n": 284105,
+        "rmse": 0.9863,
+        "mae": 0.6577,
+        "bias": 0.0675,
+        "r2": 0.981,
+        "corr": 0.9905
+      }
+    }
+  },
+  "per_depth": [
+    {
+      "depth_m": 0,
+      "model": {
+        "n": 61345,
+        "rmse": 1.2622,
+        "mae": 0.985,
+        "bias": -0.5369,
+        "r2": 0.4756,
+        "corr": 0.7561
+      },
+      "baseline": {
+        "n": 61345,
+        "rmse": 0.4082,
+        "mae": 0.2871,
+        "bias": -0.0,
+        "r2": 0.9451,
+        "corr": 0.9722
+      }
+    },
+    {
+      "depth_m": 5,
+      "model": {
+        "n": 61345,
+        "rmse": 1.1971,
+        "mae": 0.8917,
+        "bias": -0.4754,
+        "r2": 0.5154,
+        "corr": 0.7696
+      },
+      "baseline": {
+        "n": 61345,
+        "rmse": 0.4314,
+        "mae": 0.2976,
+        "bias": 0.0,
+        "r2": 0.9371,
+        "corr": 0.968
+      }
+    },
+    {
+      "depth_m": 10,
+      "model": {
+        "n": 60140,
+        "rmse": 1.1298,
+        "mae": 0.8485,
+        "bias": -0.486,
+        "r2": 0.4899,
+        "corr": 0.7695
+      },
+      "baseline": {
+        "n": 60140,
+        "rmse": 0.4493,
+        "mae": 0.3004,
+        "bias": -0.0,
+        "r2": 0.9193,
+        "corr": 0.9588
+      }
+    },
+    {
+      "depth_m": 20,
+      "model": {
+        "n": 58660,
+        "rmse": 1.0797,
+        "mae": 0.7957,
+        "bias": -0.435,
+        "r2": 0.476,
+        "corr": 0.7625
+      },
+      "baseline": {
+        "n": 58660,
+        "rmse": 0.5225,
+        "mae": 0.3302,
+        "bias": -0.0,
+        "r2": 0.8773,
+        "corr": 0.9366
+      }
+    },
+    {
+      "depth_m": 30,
+      "model": {
+        "n": 56910,
+        "rmse": 1.0822,
+        "mae": 0.7715,
+        "bias": -0.3603,
+        "r2": 0.4628,
+        "corr": 0.7467
+      },
+      "baseline": {
+        "n": 56910,
+        "rmse": 0.6689,
+        "mae": 0.4135,
+        "bias": 0.0,
+        "r2": 0.7948,
+        "corr": 0.8915
+      }
+    },
+    {
+      "depth_m": 50,
+      "model": {
+        "n": 54710,
+        "rmse": 1.5539,
+        "mae": 1.2317,
+        "bias": -0.924,
+        "r2": 0.1398,
+        "corr": 0.6964
+      },
+      "baseline": {
+        "n": 54710,
+        "rmse": 1.1157,
+        "mae": 0.7561,
+        "bias": -0.0,
+        "r2": 0.5565,
+        "corr": 0.746
+      }
+    },
+    {
+      "depth_m": 75,
+      "model": {
+        "n": 52485,
+        "rmse": 2.1916,
+        "mae": 1.8961,
+        "bias": -1.6804,
+        "r2": -0.0185,
+        "corr": 0.7687
+      },
+      "baseline": {
+        "n": 52485,
+        "rmse": 1.4383,
+        "mae": 1.1214,
+        "bias": 0.0,
+        "r2": 0.5613,
+        "corr": 0.7492
+      }
+    },
+    {
+      "depth_m": 100,
+      "model": {
+        "n": 50940,
+        "rmse": 1.9692,
+        "mae": 1.5941,
+        "bias": -1.2222,
+        "r2": 0.3226,
+        "corr": 0.81
+      },
+      "baseline": {
+        "n": 50940,
+        "rmse": 1.5264,
+        "mae": 1.2066,
+        "bias": -0.0,
+        "r2": 0.593,
+        "corr": 0.7701
+      }
+    },
+    {
+      "depth_m": 125,
+      "model": {
+        "n": 50495,
+        "rmse": 1.513,
+        "mae": 1.2121,
+        "bias": -0.168,
+        "r2": 0.5409,
+        "corr": 0.7753
+      },
+      "baseline": {
+        "n": 50495,
+        "rmse": 1.3837,
+        "mae": 1.0743,
+        "bias": 0.0,
+        "r2": 0.616,
+        "corr": 0.7849
+      }
+    },
+    {
+      "depth_m": 150,
+      "model": {
+        "n": 50205,
+        "rmse": 1.6273,
+        "mae": 1.3187,
+        "bias": 0.8141,
+        "r2": 0.3299,
+        "corr": 0.7165
+      },
+      "baseline": {
+        "n": 50205,
+        "rmse": 1.0698,
+        "mae": 0.8326,
+        "bias": 0.0,
+        "r2": 0.7104,
+        "corr": 0.8429
+      }
+    },
+    {
+      "depth_m": 200,
+      "model": {
+        "n": 49745,
+        "rmse": 2.0457,
+        "mae": 1.7877,
+        "bias": 1.5676,
+        "r2": -0.3177,
+        "corr": 0.6755
+      },
+      "baseline": {
+        "n": 49745,
+        "rmse": 0.6855,
+        "mae": 0.5357,
+        "bias": -0.0,
+        "r2": 0.8521,
+        "corr": 0.9231
+      }
+    },
+    {
+      "depth_m": 300,
+      "model": {
+        "n": 49360,
+        "rmse": 1.6368,
+        "mae": 1.3968,
+        "bias": 1.1882,
+        "r2": 0.0238,
+        "corr": 0.7351
+      },
+      "baseline": {
+        "n": 49360,
+        "rmse": 0.647,
+        "mae": 0.4934,
+        "bias": 0.0,
+        "r2": 0.8475,
+        "corr": 0.9206
+      }
+    },
+    {
+      "depth_m": 500,
+      "model": {
+        "n": 48565,
+        "rmse": 1.0021,
+        "mae": 0.7597,
+        "bias": -0.3575,
+        "r2": 0.391,
+        "corr": 0.8021
+      },
+      "baseline": {
+        "n": 48565,
+        "rmse": 0.539,
+        "mae": 0.3921,
+        "bias": 0.0,
+        "r2": 0.8238,
+        "corr": 0.9076
+      }
+    },
+    {
+      "depth_m": 700,
+      "model": {
+        "n": 48010,
+        "rmse": 1.5883,
+        "mae": 1.337,
+        "bias": -1.0906,
+        "r2": -0.6447,
+        "corr": 0.7719
+      },
+      "baseline": {
+        "n": 48010,
+        "rmse": 0.5464,
+        "mae": 0.397,
+        "bias": -0.0,
+        "r2": 0.8054,
+        "corr": 0.8974
+      }
+    },
+    {
+      "depth_m": 1000,
+      "model": {
+        "n": 0,
+        "rmse": null,
+        "mae": null,
+        "bias": null,
+        "r2": null,
+        "corr": null
+      },
+      "baseline": {
+        "n": 0,
+        "rmse": null,
+        "mae": null,
+        "bias": null,
+        "r2": null,
+        "corr": null
+      }
+    }
+  ],
+  "argo": {
+    "overall": {
+      "n": 490,
+      "rmse": 3.4973,
+      "mae": 1.5063,
+      "bias": -0.0377,
+      "r2": 0.7937,
+      "corr": 0.8926
+    },
+    "baseline": {
+      "n": 490,
+      "rmse": 3.9371,
+      "mae": 1.4567,
+      "bias": -0.1215,
+      "r2": 0.7386,
+      "corr": 0.8835
+    },
+    "n_profiles": 35,
+    "per_depth": [
+      {
+        "depth_m": 0,
+        "n": 9,
+        "rmse": 23.5094,
+        "mae": 20.8331,
+        "bias": 20.8295,
+        "r2": -3.3378,
+        "corr": 0.3523
+      },
+      {
+        "depth_m": 5,
+        "n": 30,
+        "rmse": 0.9655,
+        "mae": 0.6988,
+        "bias": -0.4832,
+        "r2": 0.3647,
+        "corr": 0.7345
+      },
+      {
+        "depth_m": 10,
+        "n": 34,
+        "rmse": 0.9539,
+        "mae": 0.7129,
+        "bias": -0.4859,
+        "r2": 0.3831,
+        "corr": 0.7487
+      },
+      {
+        "depth_m": 20,
+        "n": 34,
+        "rmse": 0.8705,
+        "mae": 0.6428,
+        "bias": -0.489,
+        "r2": 0.2686,
+        "corr": 0.7573
+      },
+      {
+        "depth_m": 30,
+        "n": 34,
+        "rmse": 0.912,
+        "mae": 0.6285,
+        "bias": -0.4662,
+        "r2": 0.1257,
+        "corr": 0.7216
+      },
+      {
+        "depth_m": 50,
+        "n": 34,
+        "rmse": 1.7297,
+        "mae": 1.3954,
+        "bias": -1.3113,
+        "r2": -2.2888,
+        "corr": 0.5973
+      },
+      {
+        "depth_m": 75,
+        "n": 35,
+        "rmse": 2.1798,
+        "mae": 1.812,
+        "bias": -1.7468,
+        "r2": -0.357,
+        "corr": 0.7175
+      },
+      {
+        "depth_m": 100,
+        "n": 35,
+        "rmse": 1.6107,
+        "mae": 1.3045,
+        "bias": -1.1357,
+        "r2": 0.271,
+        "corr": 0.808
+      },
+      {
+        "depth_m": 125,
+        "n": 35,
+        "rmse": 0.9225,
+        "mae": 0.7643,
+        "bias": -0.1006,
+        "r2": 0.7053,
+        "corr": 0.8548
+      },
+      {
+        "depth_m": 150,
+        "n": 35,
+        "rmse": 1.2427,
+        "mae": 1.0011,
+        "bias": 0.9178,
+        "r2": 0.3599,
+        "corr": 0.8468
+      },
+      {
+        "depth_m": 200,
+        "n": 35,
+        "rmse": 1.8127,
+        "mae": 1.632,
+        "bias": 1.609,
+        "r2": -0.625,
+        "corr": 0.8097
+      },
+      {
+        "depth_m": 300,
+        "n": 35,
+        "rmse": 1.4173,
+        "mae": 1.25,
+        "bias": 1.25,
+        "r2": -0.709,
+        "corr": 0.8442
+      },
+      {
+        "depth_m": 500,
+        "n": 35,
+        "rmse": 0.8874,
+        "mae": 0.6668,
+        "bias": -0.4753,
+        "r2": 0.2982,
+        "corr": 0.8612
+      },
+      {
+        "depth_m": 700,
+        "n": 35,
+        "rmse": 1.6434,
+        "mae": 1.4999,
+        "bias": -1.3701,
+        "r2": -1.447,
+        "corr": 0.845
+      },
+      {
+        "depth_m": 1000,
+        "n": 35,
+        "rmse": 2.1109,
+        "mae": 1.9193,
+        "bias": -1.744,
+        "r2": -4.3236,
+        "corr": 0.8096
+      }
+    ],
+    "matchups": [
+      {
+        "id": "argo-0000",
+        "date": "2020-01-01",
+        "lat": 8.145,
+        "lon": 66.665,
+        "region": "Arabian Sea",
+        "rmse": 1.602,
+        "bias": -0.2714,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0001",
+        "date": "2020-01-01",
+        "lat": 12.2058,
+        "lon": 62.1355,
+        "region": "Arabian Sea",
+        "rmse": 1.6607,
+        "bias": -1.1302,
+        "n_depths": 13
+      },
+      {
+        "id": "argo-0002",
+        "date": "2020-01-01",
+        "lat": 14.154,
+        "lon": 67.388,
+        "region": "Arabian Sea",
+        "rmse": 7.0556,
+        "bias": 1.0606,
+        "n_depths": 15
+      },
+      {
+        "id": "argo-0003",
+        "date": "2020-01-01",
+        "lat": 15.869,
+        "lon": 92.396,
+        "region": "Bay of Bengal",
+        "rmse": 2.0617,
+        "bias": -1.4335,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0004",
+        "date": "2020-01-01",
+        "lat": 16.832,
+        "lon": 89.402,
+        "region": "Bay of Bengal",
+        "rmse": 1.8821,
+        "bias": -0.3479,
+        "n_depths": 15
+      },
+      {
+        "id": "argo-0005",
+        "date": "2020-01-02",
+        "lat": 13.823,
+        "lon": 87.733,
+        "region": "Bay of Bengal",
+        "rmse": 1.7686,
+        "bias": -1.1842,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0006",
+        "date": "2020-01-02",
+        "lat": 14.364,
+        "lon": 66.857,
+        "region": "Arabian Sea",
+        "rmse": 0.9755,
+        "bias": -0.6171,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0007",
+        "date": "2020-01-02",
+        "lat": 15.647,
+        "lon": 72.459,
+        "region": "Arabian Sea",
+        "rmse": 1.3296,
+        "bias": -0.0997,
+        "n_depths": 15
+      },
+      {
+        "id": "argo-0008",
+        "date": "2020-01-02",
+        "lat": 16.436,
+        "lon": 68.466,
+        "region": "Arabian Sea",
+        "rmse": 0.9673,
+        "bias": -0.2582,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0009",
+        "date": "2020-01-03",
+        "lat": 10.6211,
+        "lon": 67.3074,
+        "region": "Arabian Sea",
+        "rmse": 1.5688,
+        "bias": -0.6886,
+        "n_depths": 13
+      },
+      {
+        "id": "argo-0010",
+        "date": "2020-01-03",
+        "lat": 12.7833,
+        "lon": 85.2333,
+        "region": "Bay of Bengal",
+        "rmse": 1.5004,
+        "bias": -0.4353,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0011",
+        "date": "2020-01-03",
+        "lat": 15.871,
+        "lon": 69.984,
+        "region": "Arabian Sea",
+        "rmse": 7.2772,
+        "bias": 1.9117,
+        "n_depths": 15
+      },
+      {
+        "id": "argo-0012",
+        "date": "2020-01-03",
+        "lat": 16.412,
+        "lon": 70.399,
+        "region": "Arabian Sea",
+        "rmse": 0.8015,
+        "bias": 0.0824,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0013",
+        "date": "2020-01-03",
+        "lat": 17.442,
+        "lon": 68.006,
+        "region": "Arabian Sea",
+        "rmse": 6.733,
+        "bias": 1.0038,
+        "n_depths": 15
+      },
+      {
+        "id": "argo-0014",
+        "date": "2020-01-03",
+        "lat": 17.768,
+        "lon": 66.969,
+        "region": "Arabian Sea",
+        "rmse": 6.5924,
+        "bias": 0.9436,
+        "n_depths": 15
+      },
+      {
+        "id": "argo-0015",
+        "date": "2020-01-03",
+        "lat": 20.116,
+        "lon": 65.399,
+        "region": "Arabian Sea",
+        "rmse": 6.4948,
+        "bias": 1.705,
+        "n_depths": 15
+      },
+      {
+        "id": "argo-0016",
+        "date": "2020-01-04",
+        "lat": 5.198,
+        "lon": 75.768,
+        "region": "Arabian Sea",
+        "rmse": 2.8608,
+        "bias": 0.1049,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0017",
+        "date": "2020-01-04",
+        "lat": 10.7667,
+        "lon": 85.5333,
+        "region": "Bay of Bengal",
+        "rmse": 1.4297,
+        "bias": 0.1352,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0018",
+        "date": "2020-01-04",
+        "lat": 11.627,
+        "lon": 67.346,
+        "region": "Arabian Sea",
+        "rmse": 1.3561,
+        "bias": -0.5511,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0019",
+        "date": "2020-01-04",
+        "lat": 13.2833,
+        "lon": 86.6333,
+        "region": "Bay of Bengal",
+        "rmse": 1.4744,
+        "bias": -0.6235,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0020",
+        "date": "2020-01-04",
+        "lat": 13.6167,
+        "lon": 92.25,
+        "region": "Bay of Bengal",
+        "rmse": 1.702,
+        "bias": -0.5258,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0021",
+        "date": "2020-01-04",
+        "lat": 14.104,
+        "lon": 72.729,
+        "region": "Arabian Sea",
+        "rmse": 7.5865,
+        "bias": 1.7988,
+        "n_depths": 15
+      },
+      {
+        "id": "argo-0022",
+        "date": "2020-01-04",
+        "lat": 14.574,
+        "lon": 84.878,
+        "region": "Bay of Bengal",
+        "rmse": 1.4446,
+        "bias": -0.1641,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0023",
+        "date": "2020-01-04",
+        "lat": 14.6167,
+        "lon": 85.3833,
+        "region": "Bay of Bengal",
+        "rmse": 1.4207,
+        "bias": -0.1974,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0024",
+        "date": "2020-01-04",
+        "lat": 15.5793,
+        "lon": 68.3938,
+        "region": "Arabian Sea",
+        "rmse": 0.741,
+        "bias": -0.1757,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0025",
+        "date": "2020-01-04",
+        "lat": 16.072,
+        "lon": 68.653,
+        "region": "Arabian Sea",
+        "rmse": 0.8915,
+        "bias": -0.0166,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0026",
+        "date": "2020-01-04",
+        "lat": 17.2603,
+        "lon": 65.4821,
+        "region": "Arabian Sea",
+        "rmse": 0.5235,
+        "bias": -0.347,
+        "n_depths": 13
+      },
+      {
+        "id": "argo-0027",
+        "date": "2020-01-05",
+        "lat": 8.5614,
+        "lon": 89.3374,
+        "region": "Bay of Bengal",
+        "rmse": 1.7149,
+        "bias": 0.042,
+        "n_depths": 9
+      },
+      {
+        "id": "argo-0028",
+        "date": "2020-01-05",
+        "lat": 11.225,
+        "lon": 60.212,
+        "region": "Arabian Sea",
+        "rmse": 1.341,
+        "bias": -0.7402,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0029",
+        "date": "2020-01-05",
+        "lat": 12.828,
+        "lon": 63.314,
+        "region": "Arabian Sea",
+        "rmse": 1.0342,
+        "bias": -0.5984,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0030",
+        "date": "2020-01-05",
+        "lat": 13.1195,
+        "lon": 88.5751,
+        "region": "Bay of Bengal",
+        "rmse": 1.5547,
+        "bias": -0.706,
+        "n_depths": 13
+      },
+      {
+        "id": "argo-0031",
+        "date": "2020-01-05",
+        "lat": 15.121,
+        "lon": 68.41,
+        "region": "Arabian Sea",
+        "rmse": 7.0005,
+        "bias": 1.6792,
+        "n_depths": 15
+      },
+      {
+        "id": "argo-0032",
+        "date": "2020-01-05",
+        "lat": 16.8167,
+        "lon": 85.4,
+        "region": "Bay of Bengal",
+        "rmse": 1.2381,
+        "bias": 0.2198,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0033",
+        "date": "2020-01-05",
+        "lat": 17.441,
+        "lon": 91.609,
+        "region": "Bay of Bengal",
+        "rmse": 1.8213,
+        "bias": -1.0022,
+        "n_depths": 14
+      },
+      {
+        "id": "argo-0034",
+        "date": "2020-01-05",
+        "lat": 18.183,
+        "lon": 91.177,
+        "region": "Bay of Bengal",
+        "rmse": 1.8834,
+        "bias": -0.7714,
+        "n_depths": 14
+      }
+    ]
+  },
+  "scatter_sample": [
+    {
+      "depth_m": 0,
+      "glorys": 27.526,
+      "predicted": 25.419
+    },
+    {
+      "depth_m": 0,
+      "glorys": 29.094,
+      "predicted": 26.191
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.835,
+      "predicted": 28.947
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.595,
+      "predicted": 27.915
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.623,
+      "predicted": 28.251
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.706,
+      "predicted": 27.907
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.426,
+      "predicted": 26.875
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.692,
+      "predicted": 27.386
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.526,
+      "predicted": 27.458
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.913,
+      "predicted": 26.329
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.732,
+      "predicted": 26.311
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.404,
+      "predicted": 28.265
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.525,
+      "predicted": 26.98
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.48,
+      "predicted": 27.675
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.533,
+      "predicted": 26.221
+    },
+    {
+      "depth_m": 0,
+      "glorys": 29.437,
+      "predicted": 28.014
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.743,
+      "predicted": 26.208
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.253,
+      "predicted": 27.092
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.814,
+      "predicted": 27.876
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.318,
+      "predicted": 25.816
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.504,
+      "predicted": 26.551
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.269,
+      "predicted": 27.343
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.171,
+      "predicted": 27.511
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.558,
+      "predicted": 28.263
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.131,
+      "predicted": 27.021
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.895,
+      "predicted": 28.277
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.978,
+      "predicted": 25.292
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.349,
+      "predicted": 27.049
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.212,
+      "predicted": 27.41
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.836,
+      "predicted": 27.334
+    },
+    {
+      "depth_m": 0,
+      "glorys": 29.399,
+      "predicted": 28.427
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.22,
+      "predicted": 27.457
+    },
+    {
+      "depth_m": 0,
+      "glorys": 29.406,
+      "predicted": 28.379
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.656,
+      "predicted": 25.428
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.227,
+      "predicted": 27.079
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.558,
+      "predicted": 28.022
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.516,
+      "predicted": 26.438
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.488,
+      "predicted": 26.031
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.231,
+      "predicted": 27.465
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.601,
+      "predicted": 27.481
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.096,
+      "predicted": 25.441
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.063,
+      "predicted": 27.494
+    },
+    {
+      "depth_m": 0,
+      "glorys": 29.043,
+      "predicted": 28.023
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.538,
+      "predicted": 25.398
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.06,
+      "predicted": 27.94
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.642,
+      "predicted": 27.586
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.884,
+      "predicted": 26.825
+    },
+    {
+      "depth_m": 0,
+      "glorys": 25.578,
+      "predicted": 26.656
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.753,
+      "predicted": 26.982
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.596,
+      "predicted": 26.654
+    },
+    {
+      "depth_m": 0,
+      "glorys": 29.123,
+      "predicted": 27.742
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.842,
+      "predicted": 25.595
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.763,
+      "predicted": 26.038
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.153,
+      "predicted": 25.668
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.277,
+      "predicted": 27.089
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.694,
+      "predicted": 26.105
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.797,
+      "predicted": 25.955
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.855,
+      "predicted": 28.593
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.419,
+      "predicted": 27.054
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.746,
+      "predicted": 25.601
+    },
+    {
+      "depth_m": 0,
+      "glorys": 25.799,
+      "predicted": 25.539
+    },
+    {
+      "depth_m": 0,
+      "glorys": 25.686,
+      "predicted": 25.658
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.524,
+      "predicted": 25.035
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.244,
+      "predicted": 25.54
+    },
+    {
+      "depth_m": 0,
+      "glorys": 28.191,
+      "predicted": 27.899
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.295,
+      "predicted": 26.598
+    },
+    {
+      "depth_m": 0,
+      "glorys": 25.741,
+      "predicted": 26.162
+    },
+    {
+      "depth_m": 0,
+      "glorys": 25.33,
+      "predicted": 25.312
+    },
+    {
+      "depth_m": 0,
+      "glorys": 27.819,
+      "predicted": 26.816
+    },
+    {
+      "depth_m": 0,
+      "glorys": 25.4,
+      "predicted": 25.208
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.448,
+      "predicted": 25.97
+    },
+    {
+      "depth_m": 0,
+      "glorys": 26.622,
+      "predicted": 25.157
+    },
+    {
+      "depth_m": 0,
+      "glorys": 25.226,
+      "predicted": 25.34
+    },
+    {
+      "depth_m": 0,
+      "glorys": 23.095,
+      "predicted": 26.148
+    },
+    {
+      "depth_m": 0,
+      "glorys": 23.158,
+      "predicted": 24.492
+    },
+    {
+      "depth_m": 0,
+      "glorys": 25.213,
+      "predicted": 24.833
+    },
+    {
+      "depth_m": 0,
+      "glorys": 21.632,
+      "predicted": 22.989
+    },
+    {
+      "depth_m": 0,
+      "glorys": 24.947,
+      "predicted": 25.511
+    },
+    {
+      "depth_m": 0,
+      "glorys": 24.971,
+      "predicted": 25.188
+    },
+    {
+      "depth_m": 0,
+      "glorys": 24.958,
+      "predicted": 25.992
+    },
+    {
+      "depth_m": 0,
+      "glorys": 25.65,
+      "predicted": 25.766
+    },
+    {
+      "depth_m": 0,
+      "glorys": 23.221,
+      "predicted": 26.244
+    },
+    {
+      "depth_m": 0,
+      "glorys": 24.971,
+      "predicted": 25.782
+    },
+    {
+      "depth_m": 0,
+      "glorys": 19.088,
+      "predicted": 25.053
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.531,
+      "predicted": 23.204
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.758,
+      "predicted": 23.324
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.683,
+      "predicted": 26.685
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.141,
+      "predicted": 26.643
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.299,
+      "predicted": 25.839
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.746,
+      "predicted": 28.235
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.61,
+      "predicted": 26.921
+    },
+    {
+      "depth_m": 50,
+      "glorys": 24.279,
+      "predicted": 26.725
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.767,
+      "predicted": 27.788
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.343,
+      "predicted": 26.093
+    },
+    {
+      "depth_m": 50,
+      "glorys": 23.972,
+      "predicted": 24.852
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.389,
+      "predicted": 28.632
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.789,
+      "predicted": 26.819
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.917,
+      "predicted": 25.099
+    },
+    {
+      "depth_m": 50,
+      "glorys": 29.424,
+      "predicted": 28.34
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.82,
+      "predicted": 26.142
+    },
+    {
+      "depth_m": 50,
+      "glorys": 29.102,
+      "predicted": 28.275
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.739,
+      "predicted": 25.222
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.102,
+      "predicted": 24.941
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.071,
+      "predicted": 27.537
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.449,
+      "predicted": 26.406
+    },
+    {
+      "depth_m": 50,
+      "glorys": 29.294,
+      "predicted": 28.617
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.816,
+      "predicted": 24.566
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.365,
+      "predicted": 25.722
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.108,
+      "predicted": 27.202
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.901,
+      "predicted": 27.429
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.793,
+      "predicted": 26.789
+    },
+    {
+      "depth_m": 50,
+      "glorys": 29.655,
+      "predicted": 28.832
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.617,
+      "predicted": 24.601
+    },
+    {
+      "depth_m": 50,
+      "glorys": 21.152,
+      "predicted": 25.654
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.459,
+      "predicted": 28.106
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.006,
+      "predicted": 26.302
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.054,
+      "predicted": 24.79
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.517,
+      "predicted": 27.073
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.605,
+      "predicted": 27.475
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.652,
+      "predicted": 25.068
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.2,
+      "predicted": 26.44
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.528,
+      "predicted": 28.301
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.418,
+      "predicted": 24.67
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.22,
+      "predicted": 27.396
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.615,
+      "predicted": 26.717
+    },
+    {
+      "depth_m": 50,
+      "glorys": 24.624,
+      "predicted": 24.589
+    },
+    {
+      "depth_m": 50,
+      "glorys": 22.398,
+      "predicted": 25.632
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.026,
+      "predicted": 25.552
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.022,
+      "predicted": 27.498
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.887,
+      "predicted": 25.024
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.519,
+      "predicted": 25.973
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.562,
+      "predicted": 25.309
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.562,
+      "predicted": 25.932
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.959,
+      "predicted": 24.53
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.483,
+      "predicted": 25.149
+    },
+    {
+      "depth_m": 50,
+      "glorys": 29.001,
+      "predicted": 28.783
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.904,
+      "predicted": 26.633
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.666,
+      "predicted": 24.927
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.587,
+      "predicted": 25.149
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.363,
+      "predicted": 25.218
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.466,
+      "predicted": 24.774
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.091,
+      "predicted": 25.085
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.354,
+      "predicted": 27.657
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.555,
+      "predicted": 25.762
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.533,
+      "predicted": 24.818
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.331,
+      "predicted": 24.571
+    },
+    {
+      "depth_m": 50,
+      "glorys": 28.04,
+      "predicted": 26.557
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.502,
+      "predicted": 24.024
+    },
+    {
+      "depth_m": 50,
+      "glorys": 26.444,
+      "predicted": 25.529
+    },
+    {
+      "depth_m": 50,
+      "glorys": 27.16,
+      "predicted": 24.485
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.216,
+      "predicted": 25.09
+    },
+    {
+      "depth_m": 50,
+      "glorys": 24.946,
+      "predicted": 24.501
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.084,
+      "predicted": 24.542
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.179,
+      "predicted": 25.316
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.651,
+      "predicted": 25.453
+    },
+    {
+      "depth_m": 50,
+      "glorys": 25.212,
+      "predicted": 25.178
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.381,
+      "predicted": 19.649
+    },
+    {
+      "depth_m": 100,
+      "glorys": 26.524,
+      "predicted": 21.597
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.829,
+      "predicted": 21.277
+    },
+    {
+      "depth_m": 100,
+      "glorys": 18.716,
+      "predicted": 20.228
+    },
+    {
+      "depth_m": 100,
+      "glorys": 26.73,
+      "predicted": 23.503
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.243,
+      "predicted": 22.23
+    },
+    {
+      "depth_m": 100,
+      "glorys": 19.631,
+      "predicted": 21.307
+    },
+    {
+      "depth_m": 100,
+      "glorys": 27.907,
+      "predicted": 23.096
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.634,
+      "predicted": 21.331
+    },
+    {
+      "depth_m": 100,
+      "glorys": 20.629,
+      "predicted": 19.663
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.474,
+      "predicted": 23.733
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.656,
+      "predicted": 21.917
+    },
+    {
+      "depth_m": 100,
+      "glorys": 19.057,
+      "predicted": 20.025
+    },
+    {
+      "depth_m": 100,
+      "glorys": 28.069,
+      "predicted": 23.986
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.871,
+      "predicted": 20.821
+    },
+    {
+      "depth_m": 100,
+      "glorys": 26.251,
+      "predicted": 24.126
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.969,
+      "predicted": 20.694
+    },
+    {
+      "depth_m": 100,
+      "glorys": 17.252,
+      "predicted": 19.899
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.812,
+      "predicted": 22.498
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.124,
+      "predicted": 21.071
+    },
+    {
+      "depth_m": 100,
+      "glorys": 28.163,
+      "predicted": 24.707
+    },
+    {
+      "depth_m": 100,
+      "glorys": 23.002,
+      "predicted": 20.971
+    },
+    {
+      "depth_m": 100,
+      "glorys": 17.559,
+      "predicted": 20.363
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.068,
+      "predicted": 21.861
+    },
+    {
+      "depth_m": 100,
+      "glorys": 23.954,
+      "predicted": 22.596
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.969,
+      "predicted": 21.216
+    },
+    {
+      "depth_m": 100,
+      "glorys": 28.125,
+      "predicted": 24.381
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.122,
+      "predicted": 21.214
+    },
+    {
+      "depth_m": 100,
+      "glorys": 18.519,
+      "predicted": 20.123
+    },
+    {
+      "depth_m": 100,
+      "glorys": 23.413,
+      "predicted": 22.81
+    },
+    {
+      "depth_m": 100,
+      "glorys": 23.623,
+      "predicted": 21.884
+    },
+    {
+      "depth_m": 100,
+      "glorys": 18.713,
+      "predicted": 20.581
+    },
+    {
+      "depth_m": 100,
+      "glorys": 23.187,
+      "predicted": 21.587
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.31,
+      "predicted": 22.534
+    },
+    {
+      "depth_m": 100,
+      "glorys": 19.872,
+      "predicted": 21.879
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.522,
+      "predicted": 20.909
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.577,
+      "predicted": 23.428
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.465,
+      "predicted": 21.099
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.13,
+      "predicted": 21.925
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.318,
+      "predicted": 22.237
+    },
+    {
+      "depth_m": 100,
+      "glorys": 19.241,
+      "predicted": 20.423
+    },
+    {
+      "depth_m": 100,
+      "glorys": 18.424,
+      "predicted": 20.127
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.928,
+      "predicted": 20.26
+    },
+    {
+      "depth_m": 100,
+      "glorys": 23.879,
+      "predicted": 22.568
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.98,
+      "predicted": 21.202
+    },
+    {
+      "depth_m": 100,
+      "glorys": 23.19,
+      "predicted": 22.274
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.764,
+      "predicted": 22.301
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.631,
+      "predicted": 20.376
+    },
+    {
+      "depth_m": 100,
+      "glorys": 20.019,
+      "predicted": 19.27
+    },
+    {
+      "depth_m": 100,
+      "glorys": 19.935,
+      "predicted": 20.174
+    },
+    {
+      "depth_m": 100,
+      "glorys": 26.44,
+      "predicted": 23.874
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.861,
+      "predicted": 21.938
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.676,
+      "predicted": 21.107
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.467,
+      "predicted": 21.314
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.666,
+      "predicted": 21.451
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.65,
+      "predicted": 21.211
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.8,
+      "predicted": 20.988
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.768,
+      "predicted": 22.813
+    },
+    {
+      "depth_m": 100,
+      "glorys": 21.224,
+      "predicted": 20.574
+    },
+    {
+      "depth_m": 100,
+      "glorys": 19.401,
+      "predicted": 19.601
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.283,
+      "predicted": 21.302
+    },
+    {
+      "depth_m": 100,
+      "glorys": 19.277,
+      "predicted": 19.227
+    },
+    {
+      "depth_m": 100,
+      "glorys": 23.042,
+      "predicted": 21.772
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.544,
+      "predicted": 19.893
+    },
+    {
+      "depth_m": 100,
+      "glorys": 22.128,
+      "predicted": 21.373
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.407,
+      "predicted": 21.489
+    },
+    {
+      "depth_m": 100,
+      "glorys": 25.183,
+      "predicted": 21.639
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.883,
+      "predicted": 22.613
+    },
+    {
+      "depth_m": 100,
+      "glorys": 25.235,
+      "predicted": 22.43
+    },
+    {
+      "depth_m": 100,
+      "glorys": 24.642,
+      "predicted": 22.859
+    },
+    {
+      "depth_m": 200,
+      "glorys": 12.88,
+      "predicted": 16.095
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.307,
+      "predicted": 16.634
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.574,
+      "predicted": 16.134
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.659,
+      "predicted": 14.882
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.255,
+      "predicted": 17.881
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.114,
+      "predicted": 17.077
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.561,
+      "predicted": 16.116
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.101,
+      "predicted": 17.704
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.087,
+      "predicted": 16.535
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.689,
+      "predicted": 14.748
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.199,
+      "predicted": 18.168
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.48,
+      "predicted": 16.952
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.233,
+      "predicted": 15.189
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.33,
+      "predicted": 18.408
+    },
+    {
+      "depth_m": 200,
+      "glorys": 12.78,
+      "predicted": 15.746
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.382,
+      "predicted": 18.567
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.788,
+      "predicted": 16.074
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.13,
+      "predicted": 17.289
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.515,
+      "predicted": 15.937
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.067,
+      "predicted": 18.996
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.347,
+      "predicted": 16.948
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.563,
+      "predicted": 15.291
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.417,
+      "predicted": 16.567
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.27,
+      "predicted": 17.451
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.498,
+      "predicted": 15.884
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.222,
+      "predicted": 18.586
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.105,
+      "predicted": 17.377
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.342,
+      "predicted": 17.315
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.637,
+      "predicted": 17.215
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.716,
+      "predicted": 16.182
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.145,
+      "predicted": 16.248
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.476,
+      "predicted": 17.306
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.258,
+      "predicted": 17.699
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.173,
+      "predicted": 15.659
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.58,
+      "predicted": 17.978
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.393,
+      "predicted": 17.146
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.113,
+      "predicted": 16.494
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.533,
+      "predicted": 17.447
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.851,
+      "predicted": 16.304
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.428,
+      "predicted": 15.239
+    },
+    {
+      "depth_m": 200,
+      "glorys": 15.231,
+      "predicted": 17.58
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.835,
+      "predicted": 17.261
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.387,
+      "predicted": 17.499
+    },
+    {
+      "depth_m": 200,
+      "glorys": 17.897,
+      "predicted": 18.245
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.541,
+      "predicted": 15.117
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.151,
+      "predicted": 14.297
+    },
+    {
+      "depth_m": 200,
+      "glorys": 12.969,
+      "predicted": 15.327
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.777,
+      "predicted": 18.545
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.912,
+      "predicted": 17.287
+    },
+    {
+      "depth_m": 200,
+      "glorys": 17.001,
+      "predicted": 17.226
+    },
+    {
+      "depth_m": 200,
+      "glorys": 17.09,
+      "predicted": 17.198
+    },
+    {
+      "depth_m": 200,
+      "glorys": 17.386,
+      "predicted": 17.347
+    },
+    {
+      "depth_m": 200,
+      "glorys": 17.665,
+      "predicted": 17.282
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.649,
+      "predicted": 16.889
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.084,
+      "predicted": 15.612
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.41,
+      "predicted": 14.667
+    },
+    {
+      "depth_m": 200,
+      "glorys": 17.407,
+      "predicted": 17.552
+    },
+    {
+      "depth_m": 200,
+      "glorys": 13.038,
+      "predicted": 14.676
+    },
+    {
+      "depth_m": 200,
+      "glorys": 17.167,
+      "predicted": 17.772
+    },
+    {
+      "depth_m": 200,
+      "glorys": 14.019,
+      "predicted": 15.435
+    },
+    {
+      "depth_m": 200,
+      "glorys": 16.855,
+      "predicted": 17.339
+    },
+    {
+      "depth_m": 200,
+      "glorys": 19.478,
+      "predicted": 18.083
+    },
+    {
+      "depth_m": 200,
+      "glorys": 17.988,
+      "predicted": 18.041
+    },
+    {
+      "depth_m": 200,
+      "glorys": 20.985,
+      "predicted": 19.107
+    },
+    {
+      "depth_m": 200,
+      "glorys": 20.286,
+      "predicted": 18.238
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.555,
+      "predicted": 11.541
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.746,
+      "predicted": 10.18
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.326,
+      "predicted": 9.447
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.249,
+      "predicted": 7.887
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.736,
+      "predicted": 10.7
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.933,
+      "predicted": 10.494
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.112,
+      "predicted": 9.376
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.768,
+      "predicted": 10.814
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.787,
+      "predicted": 10.372
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.1,
+      "predicted": 8.354
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.182,
+      "predicted": 11.038
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.687,
+      "predicted": 10.564
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.266,
+      "predicted": 8.92
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.018,
+      "predicted": 11.323
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.675,
+      "predicted": 9.152
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.975,
+      "predicted": 11.523
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.588,
+      "predicted": 10.166
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.24,
+      "predicted": 10.586
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.849,
+      "predicted": 9.278
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.289,
+      "predicted": 11.781
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.448,
+      "predicted": 11.88
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.121,
+      "predicted": 8.685
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.901,
+      "predicted": 9.722
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.39,
+      "predicted": 10.855
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.7,
+      "predicted": 8.948
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.448,
+      "predicted": 11.209
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.87,
+      "predicted": 12.559
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.529,
+      "predicted": 10.229
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.405,
+      "predicted": 11.257
+    },
+    {
+      "depth_m": 500,
+      "glorys": 15.601,
+      "predicted": 10.556
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.911,
+      "predicted": 9.324
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.284,
+      "predicted": 10.596
+    },
+    {
+      "depth_m": 500,
+      "glorys": 13.739,
+      "predicted": 12.481
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.946,
+      "predicted": 8.821
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.544,
+      "predicted": 10.997
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.979,
+      "predicted": 12.173
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.889,
+      "predicted": 9.461
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.651,
+      "predicted": 11.336
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.525,
+      "predicted": 11.028
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.68,
+      "predicted": 8.71
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.388,
+      "predicted": 11.163
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.096,
+      "predicted": 12.264
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.267,
+      "predicted": 11.5
+    },
+    {
+      "depth_m": 500,
+      "glorys": 13.795,
+      "predicted": 13.176
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.71,
+      "predicted": 8.258
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.71,
+      "predicted": 7.815
+    },
+    {
+      "depth_m": 500,
+      "glorys": 10.094,
+      "predicted": 9.07
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.965,
+      "predicted": 11.712
+    },
+    {
+      "depth_m": 500,
+      "glorys": 11.695,
+      "predicted": 11.309
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.414,
+      "predicted": 12.302
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.819,
+      "predicted": 11.988
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.718,
+      "predicted": 12.16
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.79,
+      "predicted": 12.338
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.12,
+      "predicted": 11.663
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.931,
+      "predicted": 9.176
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.825,
+      "predicted": 8.241
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.466,
+      "predicted": 12.851
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.794,
+      "predicted": 8.775
+    },
+    {
+      "depth_m": 500,
+      "glorys": 13.006,
+      "predicted": 12.716
+    },
+    {
+      "depth_m": 500,
+      "glorys": 9.851,
+      "predicted": 9.696
+    },
+    {
+      "depth_m": 500,
+      "glorys": 12.661,
+      "predicted": 12.249
+    },
+    {
+      "depth_m": 500,
+      "glorys": 13.07,
+      "predicted": 13.821
+    },
+    {
+      "depth_m": 500,
+      "glorys": 14.193,
+      "predicted": 13.552
+    },
+    {
+      "depth_m": 500,
+      "glorys": 13.605,
+      "predicted": 13.011
+    }
+  ],
+  "incois_sanity_check": {
+    "shape": [
+      1,
+      19,
+      25,
+      61
+    ],
+    "mean_temp_c": 17.95148277282715,
+    "min_temp_c": 6.265999794006348,
+    "max_temp_c": 30.378665924072266
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+.git/
+__pycache__/
+*.pyc
+.env*
+!.env.example
+data/*.nc
+*.log
+OCEANEMBED_PROJECT_AUDIT.md

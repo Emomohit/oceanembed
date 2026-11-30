@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: oceanembed
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: OCEANEMBED_DATA_DIR
+        value: /home/user/app/data
